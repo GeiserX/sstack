@@ -113,27 +113,14 @@ Pick one route for Claude Code. With both the plugin and the symlinks, every ski
 |---|---|---|
 | [`revive`](skills/revive/SKILL.md) | "continue" after a limit or crash | Brings cut-off work back where it really stopped, checking the world before every write. |
 
-None of them treats a stored goal as permission to merge, publish or deploy.
+None of them treats a stored goal as permission to merge, publish or deploy. Some skills call others; [Usage](https://geiserx.github.io/sstack/usage/#how-the-skills-call-each-other) shows which. The skills here are generic on purpose. Put your own policy (which branches, which reviewers, which words to avoid) in your `CLAUDE.md` or `AGENTS.md`, never in the skill, so updates stay a clean pull.
 
-## Some skills call others
-
-- `full-loop` runs `sergio-loop` to done, then `refine-loop`.
-- `review-code` hands any finding that would change behaviour to `sergio-loop` or `investigate` instead of fixing it.
-- `file-pr`, `verified-reply`, `review-pr`, `kb-review`, `docs-loop`, `tidy-repo`, `test-as-user`, `grow-my-repo` and `submit-awesome` run their text through `readable` before it goes out.
-- `test-as-user` opens its fixes with `file-pr`, and turns the usability handoffs that `refine-loop` records into journeys to walk.
-- `file-pr` uses the `github-video-embed` recipe when a UI change needs a recording in the pull request.
-- `docs-loop`, `refine-loop`, `sergio-loop` and `full-loop` share the loop contract in `shared/loop-contract.md`; the validator checks that every loop carries the same copy.
-
-## Make them yours
-
-The skills here are generic on purpose. Put your own policy (which branches, which reviewers, which words to avoid) in your `CLAUDE.md` or `AGENTS.md`, never in the skill, so updates stay a clean pull.
-
-## Skills shipped with my other projects
+## Related projects
 
 - [akou](https://github.com/GeiserX/akou) ships `akou` (record a call and ask about it while it runs) and `akou-vocab` (teach it the names a recording should spell right).
 - [unsent](https://github.com/GeiserX/unsent) ships `unsent-context`, which fills in the context of the prompts you sent.
 
-## Other people's skills (credits)
+### Other people's skills (credits)
 
 `vendor/` keeps skills written by other people as pinned snapshots with their licences:
 
@@ -146,6 +133,17 @@ Neither the plugin nor `npx skills` installs anything from `vendor/`. Link the o
 ## Documentation
 
 The full documentation is at https://geiserx.github.io/sstack/: [getting started](https://geiserx.github.io/sstack/getting-started/), [usage](https://geiserx.github.io/sstack/usage/), [development](https://geiserx.github.io/sstack/development/) and [related projects](https://geiserx.github.io/sstack/related/).
+
+## Support this project
+
+**Disclosure.** The hosting links below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you. Every other offer is on the [referrals hub](https://geiserx.github.io/referrals/) and the [support page](https://geiserx.github.io/sstack/support/).
+
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan with the code `ZETQINFOOMAB`.
+- [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit.
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that also support these projects.
+
+A star on [GitHub](https://github.com/GeiserX/sstack) helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 

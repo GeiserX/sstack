@@ -270,3 +270,12 @@ Both are written to one named reader. Change the name in your installed copy.
 /eli5 what happened with the release?
 /help-decide
 ```
+
+## How the skills call each other
+
+- `full-loop` runs `sergio-loop` to done, then `refine-loop`.
+- `review-code` hands any finding that would change behaviour to `sergio-loop` or `investigate` instead of fixing it.
+- `file-pr`, `verified-reply`, `review-pr`, `kb-review`, `docs-loop`, `tidy-repo`, `test-as-user`, `grow-my-repo` and `submit-awesome` run their text through `readable` before it goes out.
+- `test-as-user` opens its fixes with `file-pr`, and turns the usability handoffs that `refine-loop` records into journeys to walk.
+- `file-pr` uses the `github-video-embed` recipe when a UI change needs a recording in the pull request.
+- `docs-loop`, `refine-loop`, `sergio-loop` and `full-loop` share the loop contract in [`shared/loop-contract.md`](https://github.com/GeiserX/sstack/blob/main/shared/loop-contract.md); the validator checks that every loop carries the same copy.
