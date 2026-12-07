@@ -158,9 +158,9 @@ flowchart LR
 - A security problem: follow the [security policy](https://github.com/GeiserX/sstack/blob/main/SECURITY.md), never a public issue.
 - Validating a skill, rebuilding the Codex copies and running the tests: [Development](development.md). The skills from other projects kept here, and the repository this one replaced: [Related projects](related.md).
 
-## Support this project
+## Useful tools & discounts
 
-sstack is free. Hosting offers with a discount for you, CashPilot, and the ways to back the work directly are on [Support this project](support.md).
+Want an always-on server for long goal loops (up to 20% off a Hostinger VPS), or companion GeiserX tools? See [Tools & Discounts](tools.md).
 
 ## License
 
