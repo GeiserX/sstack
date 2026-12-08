@@ -134,17 +134,15 @@ Neither the plugin nor `npx skills` installs anything from `vendor/`. Link the o
 
 The full documentation is at https://geiserx.github.io/sstack/: [getting started](https://geiserx.github.io/sstack/getting-started/), [usage](https://geiserx.github.io/sstack/usage/), [development](https://geiserx.github.io/sstack/development/) and [related projects](https://geiserx.github.io/sstack/related/).
 
-## Support this project
+## Useful tools & discounts
 
-Some links below are referral links — using them supports this project at no extra cost to you.
+If you want long goal loops to keep running while your laptop is closed, these tools may help:
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for an always-on Linux VPS to run long goal loops off your laptop.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — an always-on Linux VPS to run long goal loops off your laptop; up to 20% off your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**, and on the docs site: [Tools & Discounts](https://geiserx.github.io/sstack/tools/).
 
-More offers are on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/) and on the [support page](https://geiserx.github.io/sstack/support/).
-
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
-
-A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 
