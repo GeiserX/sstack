@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `github-video-embed` no longer exports your GitHub session cookies by default. It asks you to drag the video into a GitHub comment or release editor and paste back the attachment URL. The cookie upload runs only after you say yes to a warning that those cookies give full access to your account.
 - `test-as-user` checks the sandbox before the planner describes it. CLI and docs walkers get a browser. Blockers are planted on the destination as well as the link. The skill says how to start a blinded walker that cannot hang or lose its transcript. The scorer no longer flags a shell that only writes the walker's log, and it now flags a visit to a URL taken from a hidden element. One merge pass reads every kept finding before the fixes start.
 - New skill: `readable` makes text written for another person clear on the first read. It cuts AI writing tropes, rebuilds the sentences at 80% of ASD-STE100 and keeps every fact and link. The skills that write for other people now run their text through it. For English text it runs `scripts/check.py`, which fails on dashes, semicolons, long sentences, stock words and phrases, bold labels and Title Case headings.
 - New skill: `tidy-repo` sweeps an established repo without changing what it does, refreshes the living docs and leaves guards that keep it clean.

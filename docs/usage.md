@@ -217,9 +217,10 @@ your behalf.
   It posts only the exact text you approve, then reads the posted item back.
 - [`github-video-embed`](https://github.com/GeiserX/sstack/blob/main/skills/github-video-embed/SKILL.md) gets a
   video to play inline in a GitHub Markdown file or pull request. Only a `user-attachments` URL renders a player,
-  so it uploads the file through a signed-in browser session on a classic Markdown editor page (without saving
-  anything), puts the bare URL on its own line, counts the players on the rendered page, and deletes the
-  exported cookies.
+  so by default it asks you to drag the file into a GitHub comment or release editor and paste back the
+  attachment URL. It uploads with your exported session cookies only after you say yes to a warning that they
+  give full account access, and then deletes them. It puts each bare URL in its own paragraph and counts the players
+  on the rendered page.
 
 ```text
 /file-pr
