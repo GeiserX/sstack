@@ -219,7 +219,7 @@ your behalf.
   video to play inline in a GitHub Markdown file or pull request. Only a `user-attachments` URL renders a player,
   so by default it asks you to drag the file into a GitHub comment or release editor and paste back the
   attachment URL. It uploads with your exported session cookies only after you say yes to a warning that they
-  give full account access, and then deletes them. It puts the bare URL on its own line and counts the players
+  give full account access, and then deletes them. It puts each bare URL in its own paragraph and counts the players
   on the rendered page.
 
 ```text

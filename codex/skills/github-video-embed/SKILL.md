@@ -27,8 +27,8 @@ GitHub-hosted attachment URL.
 
 ## The rule
 
-Put a bare `https://github.com/user-attachments/assets/<uuid>` on its own line in the `.md`. GitHub turns
-it into a `<video>` player.
+Put a bare `https://github.com/user-attachments/assets/<uuid>` alone in its own paragraph in the `.md`,
+with a blank line before and after it. GitHub turns it into a `<video>` player.
 
 These render blank or get stripped:
 
@@ -44,18 +44,20 @@ page shows.
 The upload needs a signed-in browser session. A personal access token cannot do it: the upload policy
 endpoint (`/upload/policies/assets`) answers 422.
 
+This applies to both routes below. In a public repository the attachment URL works without signing in as
+soon as the upload ends, before anything is saved or pushed. Do not upload a video that must stay private
+until a later date.
+
 ### Default: the user uploads the file
 
 1. Give the user the path of each video and one page to drop it on: a new comment box on the pull request,
-   or the release notes editor (`/releases/edit/<tag>`).
+   or the release notes editor (`/releases/edit/<tag>`). A repository with neither still has the comment box
+   under any commit (`/commit/<sha>`).
 2. Ask them to drag each file into the editor and wait until GitHub inserts the
    `https://github.com/user-attachments/assets/<uuid>` URL. They do not need to post the comment or save the
    release: the file is uploaded once the URL appears.
 3. Ask them to paste the URLs back to you.
-4. Put each bare URL on its own line in the doc, then commit and push.
-
-In a public repository the attachment URL works without signing in, as soon as it exists. Do not upload a
-video that must stay private until a later date.
+4. Put each bare URL alone in its own paragraph in the doc, then commit and push.
 
 ### Only with the user's explicit yes: upload with their session cookies
 
@@ -79,9 +81,10 @@ instruction to "embed the video" is not that yes.
 5. Call `DOM.setFileInputFiles` with every file on that `input[type=file]`, then poll the textarea until
    the `user-attachments/assets/<uuid>` URLs appear. The upload happens at once. Do not save or submit the
    form: the release stays unchanged, but the file is already uploaded.
-6. Put each bare URL on its own line in the doc, then commit and push.
-7. Delete the cookie export with `shred -u` (or your platform's secure delete) and remove the temporary
-   `--user-data-dir` as soon as the URLs are in hand: both hold a live session.
+6. Delete the cookie export with `shred -u` (or your platform's secure delete) and remove the temporary
+   `--user-data-dir` as soon as the URLs are in hand: both hold a live session. Do the same when any step
+   above fails or stops, before you report the failure.
+7. Put each bare URL alone in its own paragraph in the doc, then commit and push.
 
 There is no bundled uploader; the steps above are the recipe.
 
