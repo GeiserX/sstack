@@ -44,9 +44,30 @@ page shows.
 The upload needs a signed-in browser session. A personal access token cannot do it: the upload policy
 endpoint (`/upload/policies/assets`) answers 422.
 
-1. Export your own signed-in browser session's GitHub cookies, used once for this upload and shredded
-   afterwards. Include `_gh_sess`: it is a session cookie held only in browser memory, never in the
-   cookie database on disk, so take it from the live browser, not from the profile folder.
+### Default: the user uploads the file
+
+1. Give the user the path of each video and one page to drop it on: a new comment box on the pull request,
+   or the release notes editor (`/releases/edit/<tag>`).
+2. Ask them to drag each file into the editor and wait until GitHub inserts the
+   `https://github.com/user-attachments/assets/<uuid>` URL. They do not need to post the comment or save the
+   release: the file is uploaded once the URL appears.
+3. Ask them to paste the URLs back to you.
+4. Put each bare URL on its own line in the doc, then commit and push.
+
+In a public repository the attachment URL works without signing in, as soon as it exists. Do not upload a
+video that must stay private until a later date.
+
+### Only with the user's explicit yes: upload with their session cookies
+
+Never start this route by default. First warn the user: the exported cookies, `_gh_sess` above all, give
+full access to their GitHub account until that session ends. Anyone or any process that reads them can act
+as the user. Go on only when the user answers yes to that warning for this upload. A general
+instruction to "embed the video" is not that yes.
+
+1. With that yes, export the user's signed-in browser session's GitHub cookies into a file that only the
+   user can read, used once for this upload and shredded afterwards. Include `_gh_sess`: it is a session
+   cookie held only in browser memory, never in the cookie database on disk, so take it from the live
+   browser, not from the profile folder.
 2. Start a Chromium browser headless with `--remote-debugging-port` and a temporary `--user-data-dir`, and
    drive it over the DevTools protocol (Node 22 and later have a global `WebSocket`, so no extra package is
    needed).
@@ -57,22 +78,23 @@ endpoint (`/upload/policies/assets`) answers 422.
    headless. The release editor has a plain `textarea[name="release[body]"]` and an `input[type=file]`.
 5. Call `DOM.setFileInputFiles` with every file on that `input[type=file]`, then poll the textarea until
    the `user-attachments/assets/<uuid>` URLs appear. The upload happens at once. Do not save or submit the
-   form: the release stays unchanged, but the file is already uploaded, and in a public repository its URL
-   works without signing in. Do not use this for a video that must stay private until a later date.
+   form: the release stays unchanged, but the file is already uploaded.
 6. Put each bare URL on its own line in the doc, then commit and push.
+7. Delete the cookie export with `shred -u` (or your platform's secure delete) and remove the temporary
+   `--user-data-dir` as soon as the URLs are in hand: both hold a live session.
 
 There is no bundled uploader; the steps above are the recipe.
 
-## Verify, then scrub
+## Verify
 
-Fetch the rendered page with the same session and count the players:
+Count the players on the rendered page. For a public repository no session is needed:
 
 ```bash
-curl -s -b "$COOKIE_JAR" "https://github.com/$OWNER/$REPO/blob/$BRANCH/$DOC_PATH" | grep -o '<video' | wc -l
+curl -s "https://github.com/$OWNER/$REPO/blob/$BRANCH/$DOC_PATH" | grep -o '<video' | wc -l
 ```
 
-The count must equal the number of videos. Then delete the cookie export with `shred -u` (or your
-platform's secure delete) and remove the temporary `--user-data-dir`: both hold a live session.
+The count must equal the number of videos. For a private repository, ask the user to open the page and
+confirm that each video plays. Do not export cookies only to check the page.
 
 ## Alternative
 
