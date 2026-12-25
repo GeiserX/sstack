@@ -1,6 +1,6 @@
 ---
-title: "Install skills in Claude Code or Codex and add Stop hooks"
-description: "Install via the Claude Code plugin marketplace, npx skills, or scripts/install.sh for Claude Code and Codex, and wire SessionStart and Stop hooks."
+title: "Install skills in Claude Code or Codex, and Claude hooks"
+description: "Install with the Claude Code plugin marketplace, npx skills, or scripts/install.sh for Claude Code and Codex, then add the hooks for Claude Code."
 ---
 
 # Getting started
