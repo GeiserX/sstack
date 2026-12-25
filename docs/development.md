@@ -1,3 +1,8 @@
+---
+title: "Validate skills, rebuild Codex copies, and run tests"
+description: "Validate SKILL.md packages and the shared loop contract, regenerate codex/skills with build_codex.py, lint install.sh, bump plugin versions, and run unittest."
+---
+
 # Development
 
 ## Validation

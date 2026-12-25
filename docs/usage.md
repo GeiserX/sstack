@@ -1,3 +1,8 @@
+---
+title: "Use goal loops, parallel reviews, KB lookups, and revive"
+description: "Reference for /sergio-loop, /full-loop, /refine-loop, /docs-loop, parallel review and investigation skills, knowledge-base queries, readable, and revive."
+---
+
 # Usage
 
 ## Goal loop: `/sergio-loop`

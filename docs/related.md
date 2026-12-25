@@ -1,3 +1,8 @@
+---
+title: "Vendored skills, companion tools, and skill format docs"
+description: "Pinned vendor/ skill collections (pstack, writing-for-agents, frontend-design), companion skills in akou and unsent, earlier repos, and official skill docs."
+---
+
 # Related projects
 
 ## Skills from other projects

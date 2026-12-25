@@ -1,3 +1,8 @@
+---
+title: "Install skills in Claude Code or Codex and add Stop hooks"
+description: "Install via the Claude Code plugin marketplace, npx skills, or scripts/install.sh for Claude Code and Codex, and wire SessionStart and Stop hooks."
+---
+
 # Getting started
 
 Each skill is one folder in the shared `SKILL.md` format: `skills/` holds the Claude Code copies and `codex/skills/` the Codex ones. Pick one way to install for Claude Code: with both the plugin and the symlinks, every skill shows up twice.
