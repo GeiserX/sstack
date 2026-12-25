@@ -83,7 +83,7 @@ hide:
 |---|---|
 | [`file-pr`](usage.md#pull-requests-and-replies) | Opens a pull request whose title says why the change matters and whose body starts with the problem. |
 | [`github-video-embed`](usage.md#pull-requests-and-replies) | Uploads a video as a GitHub attachment so it plays inline in a doc or pull request. |
-| [`grow-my-repo`](usage.md#growing-a-repository) | Plans where an open-source repository gets listed and does the submissions an agent may do. |
+| [`grow-my-repo`](usage.md#growing-a-repository) | Plans how people find an open-source repository, search first and listings after, and does the submissions an agent may do. |
 | [`submit-awesome`](usage.md#growing-a-repository) | Sends one entry to each fitting awesome list, by that list's own rules. |
 
 ### Communication
