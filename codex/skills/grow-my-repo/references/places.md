@@ -319,7 +319,7 @@ Closed: r/programming ("No Product Promotion"), r/LocalLLaMA, r/DataHoarder, r/a
 
 ## Funding programmes and events
 
-- **NLnet** `[owner writes, only a repo built without generative AI]` A concrete technical work plan. Route: https://nlnet.nl/propose/ First grants of 5,000 to 50,000 EUR; individuals may apply. Policy 2.0 of 20 October 2026 allows no generative AI in the proposal, nor "for producing artefacts of any kind, including code, design, and documentation". https://nlnet.nl/foundation/policies/generativeAI/2.0/ Checked 2026-12-25.
+- **NLnet** `[owner writes, funded work without generative AI]` A concrete technical work plan. Route: https://nlnet.nl/propose/ First grants of 5,000 to 50,000 EUR; individuals may apply. Policy 2.0 of 20 October 2026 allows no generative AI in the proposal, and in the funded work none "for producing artefacts of any kind, including code, design, and documentation". An existing codebase with a significant amount of AI-generated code may apply, and must say so. https://nlnet.nl/foundation/policies/generativeAI/2.0/ Checked 2026-12-25.
 - **Open Source Endowment** `[worth it, agent]` Independent tools with dependents. Rule: "self-nominations are welcome too!"; "no corporate or VC-funded projects". https://endowment.dev/funding
 - **FUTO microgrants** `[worth it, owner emails]` Apps that replace a big-tech service: "one-time microgrants of $1,000–$5,000". Email grantapps@futo.org.
 - **thanks.dev, ecosyste.ms Funds** `[situational]` Money split over dependency trees; keep FUNDING.yml present.

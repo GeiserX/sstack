@@ -54,8 +54,9 @@ Awesome lists go through the `submit-awesome` skill, which writes to the same le
    `gh api repos/<owner>/<repo>/traffic/views`, `.../traffic/clones`, `.../traffic/popular/referrers`. These need
    push access; without it, ask the owner for the dated figures from the repo's Insights tab, or record the
    baseline as unavailable. Done when the ledger has the numbers or says why it has none.
-4. **Be found.** Follow "Search" below. Done when its steps 1 to 4 are checked and each missing page is written or named
-   in the plan.
+4. **Be found.** Check steps 1 to 4 of "Search" below and name each change and each missing page in the plan. Once the
+   plan is approved, make the changes, write the pages (step 5) and let engines see them (step 6). Done when each
+   approved change and page is live and in the sitemap, or named as waiting for a yes.
 5. **Plan the places, best first.** Give the round a time budget (one hour when the owner names none) and rank by likely
    users for each hour, the owner's hours included: install paths people already use, where a store or registry with a
    stale version comes before a new one; a real question the owner can answer in a community; the one or two specialist
@@ -83,12 +84,15 @@ Awesome lists go through the `submit-awesome` skill, which writes to the same le
    its date and the usual result of that place, and keep the rest in the ledger. A brief holds: the place and its submit URL, its rule
    quoted, its weekday or account-age window, the facts and links to include, and the one thing asked of the owner.
    Community posts, Hacker News text, editor pitches and grant proposals are the owner's own words; the brief
-   carries facts and the owner writes. Done when every `owner` row has its brief in the report.
-8. **List the dates.** A `later` row, a dated call for proposals or funding window, and one re-read of the traffic for the
-   whole round each get a date in the report, with the place URL. Done when each such row names its date.
+   carries facts and the owner writes. Done when the report holds the one or two best briefs and the ledger names the
+   other `owner` rows as waiting.
+8. **List the dates.** A `later` row, a dated call for proposals or funding window, and each re-read of the traffic
+   get a date in the report, with the place URL. A search change is read again after 28 days, a post or listing 7 days
+   after it goes live. Listings that went live on the same day share one date. Done when each such row names its date.
 9. **Measure.** Read stars and traffic again 28 days after a search change and 7 days after a post or listing goes live,
    labelled `verified`, `self-reported` or `inferred`. Compare whole days before with whole days after: two 14-day totals
-   that overlap show nothing, and GitHub keeps only 14 days, so save a dated copy. Clones and image pulls are mostly
+   that overlap show nothing, and GitHub keeps only 14 days, so save a dated copy. Referrers
+   come only as 14-day totals, so mark that comparison "not available" when the two overlap. Clones and image pulls are mostly
    machines, your own CI included. The best result is a stranger who installed it: an issue, a question, an install
    count. Done when every live row has a before and an after. Drop a channel that shows no signal after two tries.
 10. **Report.** One table per repo: what to do, who does it, why, URL. Then the owner's briefs, then the dates.
@@ -105,8 +109,9 @@ Awesome lists go through the `submit-awesome` skill, which writes to the same le
    description and the topics by default. Start the description with the main phrase and keep every word true. A topic
    alone may not be enough, so search again afterwards.
 4. **Fix the docs pages.** Each page has its own title (the task, in the searcher's words) and its own one-sentence
-   description. No home page is titled "Home". A page or site that moved leaves a page at the old address that answers
-   200 with an instant meta refresh and a canonical link. JavaScript on a 404 page does not count.
+   description. No home page is titled "Home". A page or site that moved redirects from its old address with a 301 or 308.
+   A static host that cannot do that, such as GitHub Pages, gets a page there that answers 200 with an instant meta
+   refresh and a canonical link. JavaScript on a 404 page does not count.
 5. **Write the missing page.** One page answers one question somebody asked: a how-to, an error message, a fair
    comparison, the replacement for a dead tool. The answer is in the first lines, with something only the maintainer
    knows: a measurement, a tested config, a limit. Say when another tool fits better. Write at most three, then measure.
