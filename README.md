@@ -95,7 +95,7 @@ Pick one route for Claude Code. With both the plugin and the symlinks, every ski
 |---|---|---|
 | [`file-pr`](skills/file-pr/SKILL.md) | "open a PR" | A ready pull request whose title says why and whose body opens with the problem. |
 | [`github-video-embed`](skills/github-video-embed/SKILL.md) | "make the video play in the README" | Gets a video onto GitHub as an attachment, so it plays inline in a doc or pull request. |
-| [`grow-my-repo`](skills/grow-my-repo/SKILL.md) | `/grow-my-repo` | Plans where an open-source repo gets listed and does the submissions an agent may do. |
+| [`grow-my-repo`](skills/grow-my-repo/SKILL.md) | `/grow-my-repo` | Plans how people find an open-source repo, search first and listings after, and does the submissions an agent may do. |
 | [`submit-awesome`](skills/submit-awesome/SKILL.md) | `/submit-awesome` | One entry per awesome list, by each list's own rules. |
 
 ### Communication

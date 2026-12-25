@@ -1,6 +1,6 @@
 ---
 name: grow-my-repo
-description: Plan and carry out where an open-source repository gets listed so people find it, from GitHub itself to registries, directories, public catalogues, media, communities and funding. Use when asked to grow, promote or publicise a repo, or where else it could be listed.
+description: Plan and carry out how people find an open-source repository, search first, then GitHub itself, registries, directories, public catalogues, media, communities and funding. Use when asked to grow, promote or publicise a repo, or where else it could be listed.
 disable-model-invocation: true
 ---
 
@@ -10,6 +10,13 @@ A **place** is anywhere a repository can be shown: a page on GitHub itself, a re
 newsletter, a community, a programme. Every place has a **route** (the way in) and a **rule** (what it accepts, in
 its own words). Its **who** is `agent` when a pull request, a form or a publish command is enough, and `owner` when
 it needs the maintainer's own voice, identity, money or decision.
+
+Search and GitHub itself usually bring most visitors. Measured on 25 December 2026 over one maintainer's 140 repositories,
+they brought 88% of the views whose source was known, and 254 attempted listings showed no reliable gain in stars. So
+the order is: be found, be easy to install, be useful where people already ask, and only then be listed. Send a mass
+round of listings only when the owner asks for one.
+
+A question about what could be done ends in a plan. Send, post or change nothing until the owner has seen it and agreed.
 
 Two files hold what is known:
 
@@ -32,16 +39,22 @@ Awesome lists go through the `submit-awesome` skill, which writes to the same le
    `gh api repos/<owner>/<repo>/traffic/views`, `.../traffic/clones`, `.../traffic/popular/referrers`. These need
    push access; without it, ask the owner for the dated figures from the repo's Insights tab, or record the
    baseline as unavailable. Done when the ledger has the numbers or says why it has none.
-4. **Plan every fitting place.** Walk `places.md` in its order: GitHub itself, registries and stores, then the
-   remaining sections, then the country and language sections that match the facts. For each place whose "fits"
-   matches the repo, read its ledger row if one exists, search the live place for the repo, and check its floor
-   (stars, age, release, domain, licence) against the facts. Give it one state: `agent now`, `owner`, `later` with
-   the first eligible day, or `no` with the rule quoted. A repo with a web UI also gets the dashboard icon sets in
-   `places.md`. Done when every `worth it` place in a fitting section has a ledger row.
-5. **Do the `agent now` rows.** Publish to a registry by its route. Fill a web form only after searching the site
+4. **Be found.** Check steps 1 to 4 of "Search" below and name each change and each missing page in the plan. Once the
+   plan is approved, make the changes, write the pages (step 5) and let engines see them (step 6). Done when each
+   approved change and page is live and in the sitemap, or named as waiting for a yes.
+5. **Plan the places, best first.** Give the round a time budget (one hour when the owner names none) and rank by likely
+   users for each hour, the owner's hours included: install paths people already use, where a store or registry with a
+   stale version comes before a new one; a real question the owner can answer in a community; the one or two specialist
+   lists or sites whose readers have this exact problem; then the rest. Read only the matching sections of `places.md`
+   and the repo's ledger rows, and refresh the state of open pull requests first. Then search the live place for the
+   repo and check its floor (stars, age, release, domain, licence) against the facts. Give it one state: `agent now`,
+   `owner`, `later` with the first eligible day, or `no` with the rule quoted. A repo with a web UI also gets the
+   dashboard icon sets in `places.md`. Stop when the budget is spent and say what was left out. Walk every section only
+   when the owner asks for a full sweep.
+6. **Do the `agent now` rows the owner approved.** Publish to a registry by its route. Fill a web form only after searching the site
    for the repo, with a known entry as a control, and confirming the exact domain. One submission per curator per
-   day, and when several repos fit one curator, the day's slot goes to the one with the fewest listings, not the
-   most stars. When the ledger's queue already names a repo for a curator's day, that repo takes the slot. Write
+   day, and when several repos fit one curator, the day's slot goes to the one whose
+   readers need it most. When the ledger's queue already names a repo for a curator's day, that repo takes the slot. Write
    each contact to the ledger when it is sent, not at the end of the run, so a run that resumes or relaunches can
    read which owners were contacted that day, its own first attempt included, and skip them. One person can run two places, which then share the slot. A place that accepts with no human review
    (Software Heritage) is paced by its rate limit alone. When the owner already has an open PR that adds several
@@ -52,17 +65,47 @@ Awesome lists go through the `submit-awesome` skill, which writes to the same le
    login from the browser that holds that session and login-free forms from an isolated one, have each agent append
    one line to a shared log right after it sends, and let one coordinator fold the log into the ledger. Done when
    each row carries its URL and one of those two states.
-6. **Hand the owner their rows.** For each `owner` place write a brief: the place and its submit URL, its rule
+7. **Hand the owner their rows, one or two at a time.** A long stack of briefs goes unused. Give the best ones, each with
+   its date and the usual result of that place, and keep the rest in the ledger. A brief holds: the place and its submit URL, its rule
    quoted, its weekday or account-age window, the facts and links to include, and the one thing asked of the owner.
    Community posts, Hacker News text, editor pitches and grant proposals are the owner's own words; the brief
-   carries facts and the owner writes. Done when every `owner` row has its brief in the report.
-7. **List the dates.** A `later` row, a dated call for proposals or funding window, and a re-read of the traffic
-   seven days after each listing goes live each get a date in the report, with the place URL. Done when each such
-   row names its date.
-8. **Measure.** On each seven-day date, read stars and traffic again and write them beside the baseline, labelled
-   `verified`, `self-reported` or `inferred`. Done when every live listing has a before and an after.
-9. **Report.** One table per repo: place, kind, state, deciding rule, URL. Then the owner's briefs, then the dates.
+   carries facts and the owner writes. Done when the report holds the one or two best briefs and the ledger names the
+   other `owner` rows as waiting.
+8. **List the dates.** A `later` row, a dated call for proposals or funding window, and each re-read of the traffic
+   get a date in the report, with the place URL. A search change is read again after 28 days, a post or listing 7 days
+   after it goes live. Listings that went live on the same day share one date. Done when each such row names its date.
+9. **Measure.** Read stars and traffic again 28 days after a search change and 7 days after a post or listing goes live,
+   labelled `verified`, `self-reported` or `inferred`. Compare whole days before with whole days after: two 14-day totals
+   that overlap show nothing, and GitHub keeps only 14 days, so save a dated copy. Referrers
+   come only as 14-day totals, so mark that comparison "not available" when the two overlap. Clones and image pulls are mostly
+   machines, your own CI included. The best result is a stranger who installed it: an issue, a question, an install
+   count. Done when every live row has a before and an after. Drop a channel that shows no signal after two tries.
+10. **Report.** One table per repo: what to do, who does it, why, URL. Then the owner's briefs, then the dates.
    Done when the table matches the ledger.
+
+## Search
+
+1. **Write the searches.** 3 to 5 phrases a person with the problem types, without the product name, taken from search
+   autocomplete, issue titles and forum threads. Keep the source of each.
+2. **Record where the repo stands.** Run each phrase in GitHub search and two web search engines. Write the position, the
+   first three results and the date in the ledger. Google positions come from Search Console only. At a captcha, stop
+   that engine and write "not measured". Ask one AI assistant too: it may name a fork instead of the repo.
+3. **Fix the words.** The GitHub description is the page title in web search, and GitHub search reads only the name, the
+   description and the topics by default. Start the description with the main phrase and keep every word true. A topic
+   alone may not be enough, so search again afterwards.
+4. **Fix the docs pages.** Each page has its own title (the task, in the searcher's words) and its own one-sentence
+   description. No home page is titled "Home". A page or site that moved redirects from its old address with a 301 or 308.
+   A static host that cannot do that, such as GitHub Pages, gets a page there that answers 200 with an instant meta
+   refresh and a canonical link. JavaScript on a 404 page does not count.
+5. **Write the missing page.** One page answers one question somebody asked: a how-to, an error message, a fair
+   comparison, the replacement for a dead tool. The answer is in the first lines, with something only the maintainer
+   knows: a measurement, a tested config, a limit. Say when another tool fits better. Write at most three, then measure.
+   Tax, health, money and legal pages go to the owner before they are published.
+6. **Let engines see it.** The page is in the sitemap, the host's robots.txt names the sitemap, and nothing blocks it.
+   Search Console needs the owner's sign-in once for each host.
+
+Spend no time on `llms.txt` for ranking, FAQ markup, text written for AI, bought links, seeded mentions or many generated
+pages. Google's own documents say these do nothing or break its rules (read 2026-12-25).
 
 ## Readiness
 
@@ -70,7 +113,7 @@ Each item opens places; the sources are in `places.md` under "What to do on the 
 
 - A stranger understands the repo from its first screen and finishes the quick start in about ten minutes with no
   sign-up. A release and docs exist.
-- The words people search for are in the repo name, the description or a topic. Some of the 20 topics are narrow
+- The words people search for are in the repo name or the description, not only in a topic. Some of the 20 topics are narrow
   ones where the repo lands on the topic's first page.
 - A licence, a code of conduct, a contributing guide and `SECURITY.md` are in the repo, and the social preview image
   is set (1280x640 px, under 1 MB).

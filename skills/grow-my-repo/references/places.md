@@ -141,7 +141,7 @@ Here publishing is the listing. Floors are noted per place; recheck them each qu
 - **MCP.Directory** `[worth it, agent]` Route: https://mcp.directory/submit Rule: "We'll auto-pull metadata from GitHub and publish within 24 hours." The description takes 100 characters at most. The 24 hours did not hold: servers sent on 2026-10-10 were still unpublished on 2026-10-12.
 - **Docker MCP Catalog** `[situational, agent]` Servers with a Dockerfile and a permissive licence. Rule: "MIT or Apache 2 are great, GPL is not". https://github.com/docker/mcp-registry
 - **GitHub MCP Registry** `[situational, owner emails]` After the Official Registry: "email partnerships@github.com and request for your server to be included." https://github.blog/ai-and-ml/generative-ai/how-to-find-install-and-manage-mcp-servers-with-the-github-mcp-registry/
-- **Smithery, ToolSDK, LobeHub** `[situational]` Read each guide; ToolSDK's asks the agent to star its repo, which is not done.
+- **Smithery, ToolSDK, LobeHub** `[situational]` Read each guide; Smithery's submit page and publishing docs answered 404 on 2026-12-25; ToolSDK's asks the agent to star its repo, which is not done.
 
 ### Closed
 
@@ -319,7 +319,7 @@ Closed: r/programming ("No Product Promotion"), r/LocalLLaMA, r/DataHoarder, r/a
 
 ## Funding programmes and events
 
-- **NLnet** `[worth it, owner writes]` A concrete technical work plan. Route: https://nlnet.nl/propose/ First grants of 5,000 to 50,000 EUR; individuals may apply. Its generative-AI policy requires disclosing and logging any AI-drafted part. https://nlnet.nl/foundation/policies/generativeAI/
+- **NLnet** `[owner writes, funded work without generative AI]` A concrete technical work plan. Route: https://nlnet.nl/propose/ First grants of 5,000 to 50,000 EUR; individuals may apply. Policy 2.0 of 20 October 2026 allows no generative AI in the proposal, and in the funded work none "for producing artefacts of any kind, including code, design, and documentation". An existing codebase with a significant amount of AI-generated code may apply, and must say so. https://nlnet.nl/foundation/policies/generativeAI/2.0/ Checked 2026-12-25.
 - **Open Source Endowment** `[worth it, agent]` Independent tools with dependents. Rule: "self-nominations are welcome too!"; "no corporate or VC-funded projects". https://endowment.dev/funding
 - **FUTO microgrants** `[worth it, owner emails]` Apps that replace a big-tech service: "one-time microgrants of $1,000–$5,000". Email grantapps@futo.org.
 - **thanks.dev, ecosyste.ms Funds** `[situational]` Money split over dependency trees; keep FUNDING.yml present.

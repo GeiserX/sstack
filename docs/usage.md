@@ -189,11 +189,11 @@ that needs you.
 
 - [`grow-my-repo`](https://github.com/GeiserX/sstack/blob/main/skills/grow-my-repo/SKILL.md) writes down the repository's facts, runs a readiness check (a quick start that works in ten
   minutes, topics people search, community files, the product it replaces, how AI was used), records the 14-day
-  traffic baseline, then walks a [reference of places](https://github.com/GeiserX/sstack/blob/main/skills/grow-my-repo/references/places.md): GitHub itself, registries and app stores, knowledge bases,
-  directories, AI tooling catalogues, media, communities, funding, European catalogues and a national layer. Each
-  place gets a state: done by the agent now, yours, later on a dated day, or no with the place's rule quoted. It
-  sends at most one submission per curator per day, confirms each listing by fetching the page, and reads the
-  traffic again seven days after each listing goes live.
+  traffic baseline, then works on search: the phrases people type, the repository description, page titles and the pages
+  that are missing. After that it plans places from a [reference of places](https://github.com/GeiserX/sstack/blob/main/skills/grow-my-repo/references/places.md), best first and inside a time budget.
+  Each place gets a state: done by the agent, yours, later on a dated day, or no with the place's rule quoted. Nothing
+  is sent before you have seen the plan. It sends at most one submission per curator per day, confirms each listing by
+  fetching the page, and compares the traffic before and after.
 - [`submit-awesome`](https://github.com/GeiserX/sstack/blob/main/skills/submit-awesome/SKILL.md) finds the awesome lists that fit, checks each one three ways for an existing entry, and opens one
   pull request per list in that list's exact format. Lists that bar AI-written or agent-opened contributions get a
   packet you can submit yourself instead.
