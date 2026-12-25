@@ -1,3 +1,8 @@
+---
+title: "Always-on VPS hosting and discounts for long agent loops"
+description: "VPS hosting options for running long Claude Code and Codex goal loops off your laptop, including Hostinger VPS discounts, CashPilot, and ways to support."
+---
+
 # Useful tools & discounts
 
 sstack runs on your own machine. If you want long goal loops to keep running while your laptop is closed, these tools and discounts can help.

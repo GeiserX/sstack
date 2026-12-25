@@ -1,4 +1,6 @@
 ---
+title: "Claude Code and Codex skills for loops and reviews"
+description: "Open-source skills for Claude Code and Codex: resumable goal and refine loops, parallel code and PR reviews, knowledge-base lookups, and work recovery."
 hide:
   - navigation
 ---
